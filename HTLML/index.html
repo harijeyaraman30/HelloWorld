@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>பயணம் — என் வாழ்க்கைக் கதை</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600;700&family=Noto+Serif+Tamil:wght@400;600;700&family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HERO SECTION ===== -->
+  <header class="hero" id="top">
+    <div class="hero__overlay"></div>
+    <div class="hero__bus-road">
+      <div class="road__line road__line--1"></div>
+      <div class="road__line road__line--2"></div>
+      <div class="road__line road__line--3"></div>
+      <div class="bus-silhouette">🚌</div>
+    </div>
+    <div class="hero__content">
+      <div class="lang-toggle-wrap">
+        <button class="lang-btn" id="langToggle" aria-label="Toggle Language">
+          <span class="lang-icon">🌐</span>
+          <span id="langLabel">Switch to English</span>
+        </button>
+      </div>
+      <p class="hero__quote" data-ta="&quot;படில ஏறும் போது கவனமா இருக்கணும் — பஸ்லயும் சரி, lifeலயும் சரி!&quot;" data-en="&quot;Be careful when you board — be it a bus, or life itself!&quot;">
+        "படில ஏறும் போது கவனமா இருக்கணும் — பஸ்லயும் சரி, lifeலயும் சரி!"
+      </p>
+      <p class="hero__quote-attr" data-ta="— நான் பார்த்த படத்தில் வரவேண்டிய வசனம்." data-en="— A dialogue that should have been in the film I watched.">— நான் பார்த்த படத்தில் வரவேண்டிய வசனம்.</p>
+      <h1 class="hero__title" data-ta="பயணம்" data-en="The Journey">பயணம்</h1>
+      <p class="hero__subtitle" data-ta="என் பேருந்து பயணங்களின் கதை" data-en="The Story of My Bus Journeys">என் பேருந்து பயணங்களின் கதை</p>
+      <a href="#index" class="hero__cta scroll-link" data-ta="கதையை தொடங்குவோம் →" data-en="Begin the Journey →">கதையை தொடங்குவோம் →</a>
+    </div>
+    <div class="hero__scroll-hint">
+      <span class="scroll-dot"></span>
+    </div>
+  </header>
+
+  <!-- ===== STICKY NAV ===== -->
+  <nav class="topnav" id="topnav">
+    <div class="topnav__inner">
+      <a href="#top" class="topnav__brand scroll-link" data-ta="🚌 பயணம்" data-en="🚌 Journey">🚌 பயணம்</a>
+      <ul class="topnav__links">
+        <li><a href="#index" class="scroll-link" data-ta="அட்டவணை" data-en="Index">அட்டவணை</a></li>
+        <li><a href="#chapter1" class="scroll-link" data-ta="தடம் 1" data-en="Track 1">தடம் 1</a></li>
+        <li><a href="#chapter2" class="scroll-link" data-ta="தடம் 2" data-en="Track 2">தடம் 2</a></li>
+        <li><a href="#chapter3" class="scroll-link" data-ta="தடம் 3" data-en="Track 3">தடம் 3</a></li>
+        <li><a href="#chapter4" class="scroll-link" data-ta="தடம் 4" data-en="Track 4">தடம் 4</a></li>
+      </ul>
+      <button class="lang-btn lang-btn--nav" id="langToggleNav" aria-label="Toggle Language">
+        <span class="lang-icon">🌐</span>
+        <span id="langLabelNav">EN</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== INTRO ===== -->
+  <section class="intro reveal" id="intro">
+    <div class="container">
+      <div class="intro__card">
+        <p class="intro__text" data-ta="என்ன காரணத்திற்காகவோ அதை நீக்கிவிட்டார், அந்த படத்தின் டைரக்டர்!" data-en="For some reason, the director of that film removed it!">
+          என்ன காரணத்திற்காகவோ அதை நீக்கிவிட்டார், அந்த படத்தின் டைரக்டர்!
+        </p>
+        <p class="intro__text" data-ta="இந்த பஸ் பயணங்கள், நம்ம life la எப்பவும் மறக்கமுடியாது. அதுவும் இந்த ஜன்னல் சீட்ல உக்காந்து காத்து வாங்கிட்டு போற சுகம் இருக்கே…. அடடா, நீங்க flightla என்ன… விண்வெளிக்கே போனா கூட கிடைக்காது 🙂" data-en="These bus journeys — you can never forget them in your life. And the pleasure of sitting at the window seat, feeling the breeze… Not even a flight to outer space can give you that 🙂">
+          இந்த பஸ் பயணங்கள், நம்ம life la எப்பவும் மறக்கமுடியாது. அதுவும் இந்த ஜன்னல் சீட்ல உக்காந்து காத்து வாங்கிட்டு போற சுகம் இருக்கே…. அடடா, நீங்க flightla என்ன… விண்வெளிக்கே போனா கூட கிடைக்காது 🙂
+        </p>
+        <p class="intro__text" data-ta="சரி, இப்போ என்னோட பேருந்து பயணங்களை பத்தி பார்க்கலாம்!! எதுக்கா? அட, வாழ்க்கைல இதெல்லாம் ஒரு rewind பட்டன் மாதிரி தானே… என்ன சொல்றீங்க 🙂" data-en="Alright, let's look at my bus journeys! Why? Well, in life, these are like a rewind button… what do you say? 🙂">
+          சரி, இப்போ என்னோட பேருந்து பயணங்களை பத்தி பார்க்கலாம்!! எதுக்கா? அட, வாழ்க்கைல இதெல்லாம் ஒரு rewind பட்டன் மாதிரி தானே… என்ன சொல்றீங்க 🙂
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INDEX / TABLE OF CONTENTS ===== -->
+  <section class="toc reveal" id="index">
+    <div class="container">
+      <h2 class="section-title" data-ta="📋 பயண அட்டவணை" data-en="📋 Journey Index">📋 பயண அட்டவணை</h2>
+      <p class="section-subtitle" data-ta="கீழே உள்ள தடங்களை கிளிக் செய்து நேரடியாக செல்லுங்கள்" data-en="Click any track below to jump directly to it">கீழே உள்ள தடங்களை கிளிக் செய்து நேரடியாக செல்லுங்கள்</p>
+      <div class="toc__grid">
+
+        <a href="#chapter1" class="toc__card scroll-link reveal-child">
+          <div class="toc__number">01</div>
+          <div class="toc__icon">☕</div>
+          <div class="toc__info">
+            <h3 data-ta="இளையராஜா நறுமண காபி நிலையம்" data-en="Ilayaraja Flavoured Coffee Station">இளையராஜா நறுமண காபி நிலையம்</h3>
+            <p data-ta="School பஸ் பயணத்தின் முதல் சாகசம் — ஒரு பை கொண்ட சிறுவனின் கதை" data-en="The first adventure of a school bus journey — story of a boy with a bag">School பஸ் பயணத்தின் முதல் சாகசம் — ஒரு பை கொண்ட சிறுவனின் கதை</p>
+          </div>
+          <span class="toc__arrow">→</span>
+        </a>
+
+        <a href="#chapter2" class="toc__card scroll-link reveal-child">
+          <div class="toc__number">02</div>
+          <div class="toc__icon">🚪</div>
+          <div class="toc__info">
+            <h3 data-ta="இது என்னோட முறை" data-en="It's My Turn">இது என்னோட முறை</h3>
+            <p data-ta="Theijo & நான் — கதவு திறக்கும் போட்டி மற்றும் Driver'ஓட கோபம்" data-en="Theijo & I — the door-opening competition and Driver's fury">Theijo & நான் — கதவு திறக்கும் போட்டி மற்றும் Driver'ஓட கோபம்</p>
+          </div>
+          <span class="toc__arrow">→</span>
+        </a>
+
+        <a href="#chapter3" class="toc__card scroll-link reveal-child">
+          <div class="toc__number">03</div>
+          <div class="toc__icon">🎬</div>
+          <div class="toc__info">
+            <h3 data-ta="மாப்பிள்ளை" data-en="Mapillai (The Groom)">மாப்பிள்ளை</h3>
+            <p data-ta="ரஜினி ரசிகன் ஒருவனின் திரைப்பட திருட்டு பயணம்!" data-en="A Rajini fan's secret cinema escapade!">ரஜினி ரசிகன் ஒருவனின் திரைப்பட திருட்டு பயணம்!</p>
+          </div>
+          <span class="toc__arrow">→</span>
+        </a>
+
+        <a href="#chapter4" class="toc__card scroll-link reveal-child">
+          <div class="toc__number">04</div>
+          <div class="toc__icon">🍲</div>
+          <div class="toc__info">
+            <h3 data-ta="ரசம்" data-en="Rasam (The Broth)">ரசம்</h3>
+            <p data-ta="உப்பு இல்லாத காய்கறி — ஒரு அண்ணன் கண்டுபிடித்த தீர்வு!" data-en="A vegetable with no salt — a solution discovered by a brother!">உப்பு இல்லாத காய்கறி — ஒரு அண்ணன் கண்டுபிடித்த தீர்வு!</p>
+          </div>
+          <span class="toc__arrow">→</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHAPTER 1 ===== -->
+  <article class="chapter chapter--odd" id="chapter1">
+    <div class="chapter__track-badge">
+      <span class="track-label" data-ta="தடம் எண்" data-en="Track No.">தடம் எண்</span>
+      <span class="track-number">1</span>
+    </div>
+    <div class="container">
+      <header class="chapter__header reveal">
+        <div class="chapter__icon">☕</div>
+        <h2 class="chapter__title" data-ta="இளையராஜா நறுமண காபி நிலையம்" data-en="Ilayaraja Flavoured Coffee Station">இளையராஜா நறுமண காபி நிலையம்</h2>
+      </header>
+
+      <div class="chapter__body">
+        <p class="chapter__para reveal" data-ta="நான் ரெகுலரா பஸ்ல போக ஆரம்பிச்சது Second standardல இருந்து தான்! அதுக்கு முன்னால பஸ்ல போனது ஞாபகம் இல்ல. ஜன்னல் சீட் தான் வேணும்னு அடம் பிடிப்பேன். கிடைச்சதும் நல்லா தூங்கிருவேன்." data-en="I started taking the bus regularly from Second Standard! I don't remember riding the bus before that. I'd stubbornly insist on the window seat. And once I got it — I'd sleep comfortably all the way.">
+          நான் ரெகுலரா பஸ்ல போக ஆரம்பிச்சது Second standardல இருந்து தான்! அதுக்கு முன்னால பஸ்ல போனது ஞாபகம் இல்ல. ஜன்னல் சீட் தான் வேணும்னு அடம் பிடிப்பேன். கிடைச்சதும் நல்லா தூங்கிருவேன்.
+        </p>
+        <p class="chapter__para reveal" data-ta="அம்மா மடில இல்லேன்னா அப்பா மடி…. ஒரே சுகவாசி தான் 🙂" data-en="If not Amma's lap, then Appa's lap… pure comfort, nothing else 🙂">
+          அம்மா மடில இல்லேன்னா அப்பா மடி…. ஒரே சுகவாசி தான் 🙂
+        </p>
+        <p class="chapter__para reveal" data-ta="இப்படி சந்தோசமா வாழ்க்கை போயிட்டு இருந்தப்ப, அம்மா, &quot;நீ இனிமே பெரிய பையன். அதனால அருப்புக்கோட்டைல போய் படி!&quot; அப்படின்னு சொன்னா." data-en="Life was going on happily like this when Amma said, &quot;You are a big boy now. So go and study in Aruppukkottai!&quot;">
+          இப்படி சந்தோசமா வாழ்க்கை போயிட்டு இருந்தப்ப, அம்மா, "நீ இனிமே பெரிய பையன். அதனால அருப்புக்கோட்டைல போய் படி!" அப்படின்னு சொன்னா.
+        </p>
+        <p class="chapter__para reveal" data-ta="சரின்னு நானும் கிளம்பிட்டேன், ஸ்கூல் பைய தூக்கிட்டு 🙂" data-en="I agreed and set off, school bag in hand 🙂">
+          சரின்னு நானும் கிளம்பிட்டேன், ஸ்கூல் பைய தூக்கிட்டு 🙂
+        </p>
+
+        <div class="fact-card reveal">
+          <span class="fact-card__icon">📍</span>
+          <p data-ta="எங்க ஊர் காரியாபட்டி, விருதுநகர் மாவட்டத்தில் இருக்கிறது. அருப்புக்கோட்டை எங்க ஊர்ல இருந்து 18 கிலோமீட்டர்." data-en="My hometown is Kariyapatti, in Virudhunagar District. Aruppukkottai is 18 kilometres from my village.">
+            எங்க ஊர் காரியாபட்டி, விருதுநகர் மாவட்டத்தில் இருக்கிறது. அருப்புக்கோட்டை எங்க ஊர்ல இருந்து 18 கிலோமீட்டர்.
+          </p>
+        </div>
+
+        <p class="chapter__para reveal" data-ta="அண்ணன் ஏற்கனவே ஒரு வருஷம் அருப்புக்கோட்டைல படிச்சுட்டு இருந்தான். அவரு பெரியவரு!! பஸ்ல சேர்ந்து போனோம். வழக்கம் போல ஜன்னல் சீட் நமக்கு தான்!" data-en="My brother had already been studying in Aruppukkottai for a year. He was the elder one!! We went together by bus. As usual, the window seat was ours!">
+          அண்ணன் ஏற்கனவே ஒரு வருஷம் அருப்புக்கோட்டைல படிச்சுட்டு இருந்தான். அவரு பெரியவரு!! பஸ்ல சேர்ந்து போனோம். வழக்கம் போல ஜன்னல் சீட் நமக்கு தான்!
+        </p>
+        <p class="chapter__para reveal" data-ta="இருபத்தியஞ்சு நிமிஷத்துக்கு அப்புறம் அருப்புக்கோட்டைல நாங்க இறங்க வேண்டிய ஸ்டாப் வந்தது." data-en="After twenty-five minutes, the stop where we had to get off arrived.">
+          இருபத்தியஞ்சு நிமிஷத்துக்கு அப்புறம் அருப்புக்கோட்டைல நாங்க இறங்க வேண்டிய ஸ்டாப் வந்தது.
+        </p>
+
+        <blockquote class="chapter__quote reveal">
+          <p data-ta="&quot;டேய், இந்த டீ கடைய பாத்துக்கோ! 'இளையராஜா நறுமண காபி நிலையம்' — இது தான் அடையாளம். சரியா?&quot; — stop பேரு சிவன் கோவில். அண்ணன் சொன்னான்." data-en="&quot;Hey, remember this tea shop! 'Ilayaraja Flavoured Coffee Station' — that's the landmark. Okay?&quot; — Stop name: Sivan Kovil. My brother said.">
+            "டேய், இந்த டீ கடைய பாத்துக்கோ! 'இளையராஜா நறுமண காபி நிலையம்' — இது தான் அடையாளம். சரியா?" — stop பேரு சிவன் கோவில். அண்ணன் சொன்னான்.
+          </p>
+        </blockquote>
+
+        <p class="chapter__para reveal" data-ta="அடுத்த நாள் பஸ்ல ஒரே கூட்டம். எங்க அண்ணன் ஒரு மூலைல இருந்தார், நான் ஒரு மூலைல. ஏதோ ஒரு சீட்ல ரெண்டு பேருக்கு நடுவுல மாட்டிகிட்டேன். பாவி பசங்க, என்னை சட்னி ஆகிடானுங்க!" data-en="The next day the bus was packed. My brother was in one corner, I was in another. I got sandwiched between two people on a seat. Poor guys — they almost turned me into chutney!">
+          அடுத்த நாள் பஸ்ல ஒரே கூட்டம். எங்க அண்ணன் ஒரு மூலைல இருந்தார், நான் ஒரு மூலைல. ஏதோ ஒரு சீட்ல ரெண்டு பேருக்கு நடுவுல மாட்டிகிட்டேன். பாவி பசங்க, என்னை சட்னி ஆகிடானுங்க!
+        </p>
+        <p class="chapter__para reveal" data-ta="அடையாளமா இருந்த டீ கடை தாண்டி பஸ் போயிடுச்சு. கண்டக்டர் சிவன் கோவில் stop வந்ததை சொன்னாராம் — யாருக்கு தெரியும்." data-en="The bus passed the landmark tea shop. The conductor apparently announced the Sivan Kovil stop — who knew!">
+          அடையாளமா இருந்த டீ கடை தாண்டி பஸ் போயிடுச்சு. கண்டக்டர் சிவன் கோவில் stop வந்ததை சொன்னாராம் — யாருக்கு தெரியும்.
+        </p>
+        <p class="chapter__para reveal" data-ta="அடுத்த ஸ்டாப் வந்துடுச்சு! நான் இறங்கி பாத்தா அவன காணோம் 😢 பயத்துல அழுகை வண்டி வண்டியா வந்துருச்சு. நான் அழுத உடனே, கண்டக்டர் ஒருத்தர கூப்டு 'இந்த பையன சிவன் கோவில் ஸ்டாப்ல விட்ருங்க'." data-en="The next stop came! I got down and my brother was nowhere 😢 I burst into tears with fear. As soon as I cried, someone called the conductor to drop this boy at the Sivan Kovil stop.">
+          அடுத்த ஸ்டாப் வந்துடுச்சு! நான் இறங்கி பாத்தா அவன காணோம் 😢 பயத்துல அழுகை வண்டி வண்டியா வந்துருச்சு. நான் அழுத உடனே, கண்டக்டர் ஒருத்தர கூப்டு "இந்த பையன சிவன் கோவில் ஸ்டாப்ல விட்ருங்க".
+        </p>
+        <p class="chapter__para reveal" data-ta="இந்த நேரத்துல நான் ஸ்டாப்ல இறங்கலனு, எங்க அண்ணன் என்ன தேடிட்டு, shortcut la பஸ் standku போய்டார். பஸ் ஸ்டாண்ட்ல, கண்டக்டர் 'உன் தம்பி சிவன் கோவிலுக்கு அடுத்த ஸ்டாப்ல இறங்கினான். தெரிஞ்சவர் கூட சிவன் கோவில் ஸ்டாப்க்கு அனுப்பிவச்சேன். இந்நேரம் schooluku போயிருப்பான். நீ school ல போய் பாரு' என்று சொல்லிருக்காரு." data-en="At that time, since I hadn't gotten off, my brother searched and went to the bus stand via a shortcut. At the bus stand, the conductor told him, 'Your brother got off at the next stop after Sivan Kovil. I sent someone who knew the area to escort him back to Sivan Kovil. By now he must have gone to school. Go check there.'">
+          இந்த நேரத்துல நான் ஸ்டாப்ல இறங்கலனு, எங்க அண்ணன் என்ன தேடிட்டு, shortcut la பஸ் standku போய்டார். பஸ் ஸ்டாண்ட்ல, கண்டக்டர் "உன் தம்பி சிவன் கோவிலுக்கு அடுத்த ஸ்டாப்ல இறங்கினான். தெரிஞ்சவர் கூட சிவன் கோவில் ஸ்டாப்க்கு அனுப்பிவச்சேன். இந்நேரம் schooluku போயிருப்பான். நீ school ல போய் பாரு" சொல்லிருக்காரு.
+        </p>
+
+        <blockquote class="chapter__quote chapter__quote--fun reveal">
+          <p data-ta="ஆனா schoolku வந்துட்டு, எங்க அண்ணன் என்னை திட்ல 🙂" data-en="But once he got to school, my brother scolded me 🙂">
+            ஆனா schoolku வந்துட்டு, எங்க அண்ணன் என்னை திட்ல 🙂
+          </p>
+        </blockquote>
+      </div>
+
+      <div class="chapter__backnav">
+        <a href="#index" class="back-btn scroll-link" data-ta="← அட்டவணைக்கு திரும்பு" data-en="← Back to Index">← அட்டவணைக்கு திரும்பு</a>
+        <a href="#chapter2" class="next-btn scroll-link" data-ta="அடுத்த தடம் →" data-en="Next Track →">அடுத்த தடம் →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== CHAPTER 2 ===== -->
+  <article class="chapter chapter--even" id="chapter2">
+    <div class="chapter__track-badge">
+      <span class="track-label" data-ta="தடம் எண்" data-en="Track No.">தடம் எண்</span>
+      <span class="track-number">2</span>
+    </div>
+    <div class="container">
+      <header class="chapter__header reveal">
+        <div class="chapter__icon">🚪</div>
+        <h2 class="chapter__title" data-ta="இது என்னோட முறை" data-en="It's My Turn">இது என்னோட முறை</h2>
+      </header>
+
+      <div class="chapter__body">
+        <p class="chapter__para reveal" data-ta="நானும் என் நண்பன் தேய்ஜோவும் (Teijo) எப்பவும் ஸ்கூல்ல இருந்து ஒன்னா தான் வீட்டுக்கு வருவோம். நான் second standard படிக்கும் போது, அவன் first படித்து கொண்டிருந்தான்." data-en="My friend Teijo and I always used to come home together from school. When I was in Second Standard, he was in First Standard.">
+          நானும் என் நண்பன் தேய்ஜோவும் (Teijo) எப்பவும் ஸ்கூல்ல இருந்து ஒன்னா தான் வீட்டுக்கு வருவோம். நான் second standard படிக்கும் போது, அவன் first படித்து கொண்டிருந்தான்.
+        </p>
+        <p class="chapter__para reveal" data-ta="காரியாபட்டியில் அவன் வீடு, எங்க வீட்டிற்கு diagnola இருக்கும். அவன் அப்பா தான், எங்கள் இருவருக்கும் chess மாஸ்டர். பையன் அப்பவே ரொம்ப ஷார்ப். இப்போ பாகுபலி படத்துல VFX பண்ற அளவுக்கு பெரிய ஆளா வளர்ந்துட்டான் 🙂" data-en="In Kariyapatti, his house was diagonally opposite ours. His father was our chess master. The boy was very sharp even then. Now he's grown into someone who does VFX work for a Baahubali-level film 🙂">
+          காரியாபட்டியில் அவன் வீடு, எங்க வீட்டிற்கு diagnola இருக்கும். அவன் அப்பா தான், எங்கள் இருவருக்கும் chess மாஸ்டர். பையன் அப்பவே ரொம்ப ஷார்ப். இப்போ பாகுபலி படத்துல VFX பண்ற அளவுக்கு பெரிய ஆளா வளர்ந்துட்டான் 🙂
+        </p>
+        <p class="chapter__para reveal" data-ta="first standard படிக்கும் போதே என்னிடம், 'தெருவில் விற்கும் ஸ்வீட் பன் சாப்பிடாதே, அதுல ஸுகரோட saccharin'um கலந்திருக்குனு' சொல்லுவான். நாம எந்த காலத்துல சொல்ற பேச்ச கேட்டோம் 🙂" data-en="Even in First Standard he would tell me, 'Don't eat the sweet buns sold on the street, they mix saccharin with sugar.' Like we ever listened to anyone's advice 🙂">
+          first standard படிக்கும் போதே என்னிடம், "தெருவில் விற்கும் ஸ்வீட் பன் சாப்பிடாதே, அதுல ஸுகரோட saccharin'um கலந்திருக்குனு" சொல்லுவான். நாம எந்த காலத்துல சொல்ற பேச்ச கேட்டோம் 🙂
+        </p>
+
+        <div class="fact-card reveal">
+          <span class="fact-card__icon">🚌</span>
+          <p data-ta="ஒரு நாள் பள்ளி முடிந்தவுடன், ஜெயவிலாஸ் பேருந்தில் காரியாபட்டிக்கு சென்றோம். பேருந்தில் நல்ல கூட்டம். ரெண்டு பேருக்கும் இடம் கிடைக்கலை. இடம் இல்லைனா முன்னால போய் டிரைவர் அருகில் நின்று கொள்வோம். மொத்த பஸ்ஸயும் மனுஷன் ஒத்த ஆளா எப்புடி control பன்றாருனு பாப்போம்." data-en="One day after school ended, we took the Jayavilas bus to Kariyapatti. The bus was crowded. No seats for either of us. If there's no seat, we'd go to the front and stand near the driver. We'd watch how one man controls an entire bus all by himself.">
+            ஒரு நாள் பள்ளி முடிந்தவுடன், ஜெயவிலாஸ் பேருந்தில் காரியாபட்டிக்கு சென்றோம். பேருந்தில் நல்ல கூட்டம். ரெண்டு பேருக்கும் இடம் கிடைக்கலை. இடம் இல்லைனா முன்னால போய் டிரைவர் அருகில் நின்று கொள்வோம். மொத்த பஸ்ஸயும் மனுஷன் ஒத்த ஆளா எப்புடி control பன்றாருனு பாப்போம்.
+          </p>
+        </div>
+
+        <p class="chapter__para reveal" data-ta="எப்பவும் பழைய பாட்டு போடுற டிரைவர், அன்னைக்கு அதையும் போடல. என்னடா பண்றதுன்னு யோசிச்சு, ரெண்டு பேரும் ஒரு விளையாட்டு விளையாடலாம்னு முடிவு பண்ணோம். அதாவது ஒவ்வொரு நிறுத்தமிலும், ஒருத்தர் பேருந்தின் கதவை திறந்து விடவேண்டும். யாருக்கு நிறைய தடவை கிடைக்குது என்பது தான் போட்டி 🙂" data-en="The driver who always played old songs didn't play any that day. Wondering what to do, we decided to play a game. At every stop, one of us had to open the bus door. The competition was who gets to do it the most times 🙂">
+          எப்பவும் பழைய பாட்டு போடுற டிரைவர், அன்னைக்கு அதையும் போடல. என்னடா பண்றதுன்னு யோசிச்சு, ரெண்டு பேரும் ஒரு விளையாட்டு விளையாடலாம்னு முடிவு பண்ணோம். அதாவது ஒவ்வொரு நிறுத்தமிலும், ஒருத்தர் பேருந்தின் கதவை திறந்து விடவேண்டும். யாருக்கு நிறைய தடவை கிடைக்குது என்பது தான் போட்டி 🙂
+        </p>
+        <p class="chapter__para reveal" data-ta="எல்லாம் ஒழுங்கா தான் போய்க்கிட்டு இருந்துச்சு, கல்குறிச்சிக்கு முந்தின நிறுத்தம் வரை. கல்குறிச்சி நிறுத்தம் தேய்ஜோவின் முறை. ஆனால் நிறுத்தம் வருவதற்கு முன்னாலயே, நான் முந்திரிக்கொட்டை மாதிரி முந்திக்கொண்டு கதவை திறந்து விட்டேன் 🙂" data-en="Everything was going smoothly until the stop before Kalkurichchi. The Kalkurichchi stop was Theijo's turn. But before the stop came, I jumped ahead like a cashew nut and opened the door 🙂">
+          எல்லாம் ஒழுங்கா தான் போய்க்கிட்டு இருந்துச்சு, கல்குறிச்சிக்கு முந்தின நிறுத்தம் வரை. கல்குறிச்சி நிறுத்தம் தேய்ஜோவின் முறை. ஆனால் நிறுத்தம் வருவதற்கு முன்னாலயே, நான் முந்திரிக்கொட்டை மாதிரி முந்திக்கொண்டு கதவை திறந்து விட்டேன் 🙂
+        </p>
+
+        <blockquote class="chapter__quote chapter__quote--fun reveal">
+          <p data-ta="&quot;கெட்ட பய சார்… இந்த ஹரி&quot;. ரெண்டாவது படிக்கும் போதே மூளை எம்புட்டு கிரிமினலா வேலை பார்த்திருக்கு பாருங்க.." data-en="&quot;Naughty fellow this Hari!&quot; Look at how criminally the brain was working even in Second Standard..">
+            "கெட்ட பய சார்… இந்த ஹரி". ரெண்டாவது படிக்கும் போதே மூளை எம்புட்டு கிரிமினலா வேலை பார்த்திருக்கு பாருங்க..
+          </p>
+        </blockquote>
+
+        <p class="chapter__para reveal" data-ta="ஸ்டாப்க்கு முன்னாலயே கதவு திறக்கப்பட்டதால், ஸ்டாப்ல நிற்கும் போது, அது ஆடிக்கொண்டே, almost பஸ் ஏற நிக்கிறவங்க மேல இடிக்க போச்சு. டிரைவர்க்கு வந்துச்சே கோபம்." data-en="Since the door was opened before the stop, when the bus stopped, it swung and almost hit the people waiting to board. The driver was furious.">
+          ஸ்டாப்க்கு முன்னாலயே கதவு திறக்கப்பட்டதால், ஸ்டாப்ல நிற்கும் போது, அது ஆடிக்கொண்டே, almost பஸ் ஏற நிக்கிறவங்க மேல இடிக்க போச்சு. டிரைவர்க்கு வந்துச்சே கோபம்.
+        </p>
+        <p class="chapter__para reveal" data-ta="அவ்வளவு நேரம், ஒழுங்கா திறந்து விட்டப்ப எல்லாம் சந்தோசப்பட்ட மனுஷன். 'நீ எல்லாம் என்னடா பள்ளிக்கூடத்துல படிக்கிற. ஸ்டாப்ல நிக்கிறவங்கள கொன்னு புடாத' அப்படின்னு திட்டினாரு. சோகமா உள்ள போய் நின்னா, 'உனக்கும் எனக்கும் சம்பந்தமே இல்ல' என்பது போல என்னை பார்த்தான், என் அண்ணன் 😉" data-en="The same man who had been happy when we opened it properly! He scolded, 'What kind of student are you? Don't try to kill people waiting at the stop!' I went inside sadly, and my brother looked at me as if to say 'I have nothing to do with you' 😉">
+          அவ்வளவு நேரம், ஒழுங்கா திறந்து விட்டப்ப எல்லாம் சந்தோசப்பட்ட மனுஷன். "நீ எல்லாம் என்னடா பள்ளிக்கூடத்துல படிக்கிற. ஸ்டாப்ல நிக்கிறவங்கள கொன்னு புடாத" அப்படின்னு திட்டினாரு. சோகமா உள்ள போய் நின்னா, "உனக்கும் எனக்கும் சம்பந்தமே இல்ல" என்பது போல என்னை பார்த்தான், என் அண்ணன் 😉
+        </p>
+
+        <!-- Gratitude section -->
+        <div class="gratitude-box reveal">
+          <h3 class="gratitude-box__title" data-ta="💛 சில நன்றி நவிலல்கள்" data-en="💛 A Few Words of Gratitude">💛 சில நன்றி நவிலல்கள்</h3>
+          <p data-ta="முதல் நன்றி அம்மாவுக்கு. சொந்த ஊரில் தாத்தா நடத்தி வந்த பள்ளிக்கூடம் இருந்தாலும், தன் பிள்ளைகள் ஆங்கில வழி கல்வி பயில வேண்டும் என்று அருப்புக்கோட்டை Lions ஸ்கூலில் சேர்த்தாள். அந்த தைரியத்திற்கு முதல் நன்றி." data-en="First thanks to Amma. Even though grandfather ran a school in our hometown, she enrolled us in the Lions School in Aruppukkottai for English-medium education. First thanks for that courage.">
+            முதல் நன்றி அம்மாவுக்கு. சொந்த ஊரில் தாத்தா நடத்தி வந்த பள்ளிக்கூடம் இருந்தாலும், தன் பிள்ளைகள் ஆங்கில வழி கல்வி பயில வேண்டும் என்று அருப்புக்கோட்டை Lions ஸ்கூலில் சேர்த்தாள். அந்த தைரியத்திற்கு முதல் நன்றி.
+          </p>
+          <p data-ta="அன்று அம்மா அப்படி செய்யவில்லை என்றால், இந்த பயணம் இருந்திருக்காது." data-en="If Amma hadn't done that, this journey wouldn't have existed.">
+            அன்று அம்மா அப்படி செய்யவில்லை என்றால், இந்த பயணம் இருந்திருக்காது.
+          </p>
+          <p data-ta="Theijoவின் அம்மா — கீதா அத்தை. கீதா அத்தை கண்டிப்பானவர். நல்லா சமைப்பாங்க. எனக்கு சின்ன வயதில் Primary Complex இருந்தது. அதை சரி பண்ணவில்லை என்றால் Fits வரும் என அம்மா சொல்லியிருக்கிறாள். இந்த Primary Complex'ற்கு ஆட்டு ஈரல் தான் சரியான உணவு. எங்கள் வீட்டில் சைவம் தான். அதனால், அந்த ஆட்டு ஈரலை சமைத்து கொடுத்தது கீதா அத்தை தான் 🙂 அத்தைக்கு பல கோடி நன்றிகள் 🙂" data-en="Theijo's mother — Keetha Athai. Keetha Athai was strict. She cooked very well. I had a Primary Complex as a child. Amma said if it's not treated, fits would come. For this condition, mutton liver is the right food. Our household was vegetarian. So the person who cooked and gave me that mutton liver was Keetha Athai 🙂 A million thanks to Athai 🙂">
+            Theijoவின் அம்மா — கீதா அத்தை. கீதா அத்தை கண்டிப்பானவர். நல்லா சமைப்பாங்க. எனக்கு சின்ன வயதில் Primary Complex இருந்தது. அதை சரி பண்ணவில்லை என்றால் Fits வரும் என அம்மா சொல்லியிருக்கிறாள். இந்த Primary Complex'ற்கு ஆட்டு ஈரல் தான் சரியான உணவு. எங்கள் வீட்டில் சைவம் தான். அதனால், அந்த ஆட்டு ஈரலை சமைத்து கொடுத்தது கீதா அத்தை தான் 🙂 அத்தைக்கு பல கோடி நன்றிகள் 🙂
+          </p>
+          <div class="poem-block" data-ta="அன்று என் உடம்பு
+சரியாக வேண்டும் என
+ஈரலை
+இரவலாய் வாங்கி கொடுத்த அம்மா,
+
+இன்று உடம்பு
+கெட்டு விடும் என
+கோழி பிரியாணிக்கு
+தடா போடுகிறாள் 🙂
+
+ஆட்டு பிரியாணிக்கும் அதே தடை தான் 🙂" data-en="Then, so that my body
+would be well,
+she borrowed liver
+and gave it to me —
+
+Now, fearing my body
+will be ruined,
+she bans me
+from chicken biryani 🙂
+
+Same ban for mutton biryani too 🙂">
+            அன்று என் உடம்பு<br/>
+            சரியாக வேண்டும் என<br/>
+            ஈரலை<br/>
+            இரவலாய் வாங்கி கொடுத்த அம்மா,<br/><br/>
+            இன்று உடம்பு<br/>
+            கெட்டு விடும் என<br/>
+            கோழி பிரியாணிக்கு<br/>
+            தடா போடுகிறாள் 🙂<br/><br/>
+            ஆட்டு பிரியாணிக்கும் அதே தடை தான் 🙂
+          </div>
+          <p data-ta="நிற்க, Theijo வேறு திசையில் பயணத்தை தொடர்கிறான். ஆம், அவனை மதுரையில் உள்ள Dolphin பள்ளியில் சேர்த்து விட்டார்கள். வருத்தம் தான். ஆனால் நான் வெளியில் காண்பிக்கவில்லை." data-en="Wait, Theijo continues his journey in a different direction. Yes, he was enrolled in Dolphin School in Madurai. It's sad. But I didn't show it.">
+            நிற்க, Theijo வேறு திசையில் பயணத்தை தொடர்கிறான். ஆம், அவனை மதுரையில் உள்ள Dolphin பள்ளியில் சேர்த்து விட்டார்கள். வருத்தம் தான். ஆனால் நான் வெளியில் காண்பிக்கவில்லை.
+          </p>
+        </div>
+      </div>
+
+      <div class="chapter__backnav">
+        <a href="#index" class="back-btn scroll-link" data-ta="← அட்டவணைக்கு திரும்பு" data-en="← Back to Index">← அட்டவணைக்கு திரும்பு</a>
+        <a href="#chapter3" class="next-btn scroll-link" data-ta="அடுத்த தடம் →" data-en="Next Track →">அடுத்த தடம் →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== CHAPTER 3 ===== -->
+  <article class="chapter chapter--odd" id="chapter3">
+    <div class="chapter__track-badge">
+      <span class="track-label" data-ta="தடம் எண்" data-en="Track No.">தடம் எண்</span>
+      <span class="track-number">3</span>
+    </div>
+    <div class="container">
+      <header class="chapter__header reveal">
+        <div class="chapter__icon">🎬</div>
+        <h2 class="chapter__title" data-ta="மாப்பிள்ளை" data-en="Mapillai (The Groom)">மாப்பிள்ளை</h2>
+      </header>
+
+      <div class="chapter__body">
+        <p class="chapter__para reveal" data-ta="நான் தலைவர் ரஜினியின் ரசிகன். நண்பன் Theijo'வும் தான். ரசிகன் என்பதை விட வெறியன் என்று சொன்னால் பொருத்தமாய் இருக்கும்." data-en="I am a fan of Thalaiver Rajinikanth. My friend Theijo was too. 'Fan' is an understatement — 'fanatic' would be more fitting.">
+          நான் தலைவர் ரஜினியின் ரசிகன். நண்பன் Theijo'வும் தான். ரசிகன் என்பதை விட வெறியன் என்று சொன்னால் பொருத்தமாய் இருக்கும்.
+        </p>
+        <p class="chapter__para reveal" data-ta="நான் நான்காம் வகுப்பு படிக்கும் போது, அருப்புக்கோட்டை மஹாராணி theatre'ல மாப்பிள்ளை படம் வந்தது. நான் அம்மாவிடம் போய் படத்துக்கு போலாமான்னு கேட்டேன். அம்மா என்ன கோபத்தில் இருந்தார்களோ, தெரிய வில்லை — 'உனக்கு வேற வேலை இல்லையா. படம் ரொம்ப முக்கியமா' என்று திட்டி விட்டார்கள்." data-en="When I was in Fourth Standard, the film 'Mapillai' was showing at Maharani Theatre in Aruppukkottai. I asked Amma if we could go see it. Whatever mood she was in, she scolded, 'Don't you have anything else to do? Is the film that important?'">
+          நான் நான்காம் வகுப்பு படிக்கும் போது, அருப்புக்கோட்டை மஹாராணி theatre'ல மாப்பிள்ளை படம் வந்தது. நான் அம்மாவிடம் போய் படத்துக்கு போலாமான்னு கேட்டேன். அம்மா என்ன கோபத்தில் இருந்தார்களோ, தெரிய வில்லை — "உனக்கு வேற வேலை இல்லையா. படம் ரொம்ப முக்கியமா" என்று திட்டி விட்டார்கள்.
+        </p>
+
+        <div class="fact-card reveal">
+          <span class="fact-card__icon">🏛️</span>
+          <p data-ta="மொத்தம் 2 theatre — ராணி மற்றும் மகாராணி. மதுரையில் இருந்து அருப்புக்கோட்டைக்கு உள்ளே செல்லும் போது, பாலத்தில் பேருந்து போகும் போது, வலது கை பக்கம் ரொம்ப பிரமாண்டமாய் இருக்கும். வேறு ஒருவர், அந்த திரைஅரங்குகளை வாங்கிய பின்னர், தனது களையை இழந்தன என்று தான் கூறுவேன்." data-en="Two theatres in total — Rani and Maharani. When the bus crosses the bridge from Madurai to Aruppukkottai, on the right side it looks magnificent. After another owner bought those theatres, I'd say they lost their charm.">
+            மொத்தம் 2 theatre — ராணி மற்றும் மகாராணி. மதுரையில் இருந்து அருப்புக்கோட்டைக்கு உள்ளே செல்லும் போது, பாலத்தில் பேருந்து போகும் போது, வலது கை பக்கம் ரொம்ப பிரமாண்டமாய் இருக்கும். வேறு ஒருவர், அந்த திரைஅரங்குகளை வாங்கிய பின்னர், தனது களையை இழந்தன என்று தான் கூறுவேன்.
+          </p>
+        </div>
+
+        <p class="chapter__para reveal" data-ta="அம்மா அனுமதி கொடுக்காத சோகத்தில் பள்ளிக்கு சென்று வந்தேன். மற்றொரு நண்பன் அதற்குள் படத்தை பார்த்து விட்டான். வீட்டிற்கு பேருந்தில் வரும் போது, 'தலைவர் அப்படி, இப்படி'னு நல்லா ஏத்தி விட்டான். என்னால தாங்க முடியல. பேசாம இருந்தேன்." data-en="I went to school with the sadness of Amma not giving permission. Another friend had already seen the film. While coming home by bus, he hyped it up: 'Thalaiver did this, did that…' I couldn't bear it. I stayed silent.">
+          அம்மா அனுமதி கொடுக்காத சோகத்தில் பள்ளிக்கு சென்று வந்தேன். மற்றொரு நண்பன் அதற்குள் படத்தை பார்த்து விட்டான். வீட்டிற்கு பேருந்தில் வரும் போது, "தலைவர் அப்படி, இப்படி"னு நல்லா ஏத்தி விட்டான். என்னால தாங்க முடியல. பேசாம இருந்தேன்.
+        </p>
+
+        <blockquote class="chapter__quote reveal">
+          <p data-ta="&quot;சனிக்கிழமை அரை நாள் school முடிஞ்சதும், Matney show போகலாம். டிக்கெட்டிற்கு நான் பணம் ரெடி பண்ணிடுறேன்&quot; — சத்யா" data-en="&quot;After half-day Saturday school ends, let's go to the Matinée show. I'll get the ticket money ready.&quot; — Sathya">
+            "சனிக்கிழமை அரை நாள் school முடிஞ்சதும், Matney show போகலாம். டிக்கெட்டிற்கு நான் பணம் ரெடி பண்ணிடுறேன்" — சத்யா
+          </p>
+        </blockquote>
+
+        <p class="chapter__para reveal" data-ta="மறுநாள் அம்மாவிடம், 'மதிய உணவு கொடுங்கள். நான் பள்ளியில் சாப்பிட்டு விட்டு வருகிறேன்' என்று கூறினேன். அம்மாவும் எதுவும் சொல்லாமல், சாப்பாடு கொடுத்தார்கள்." data-en="The next morning I told Amma, 'Give me lunch. I'll eat at school and come back.' Amma gave food without saying anything.">
+          மறுநாள் அம்மாவிடம், "மதிய உணவு கொடுங்கள். நான் பள்ளியில் சாப்பிட்டு விட்டு வருகிறேன்" என்று கூறினேன். அம்மாவும் எதுவும் சொல்லாமல், சாப்பாடு கொடுத்தார்கள்.
+        </p>
+        <p class="chapter__para reveal" data-ta="அரை நாள் பள்ளி முடிந்தவுடன், நண்பன் சத்யாவுடன் கிளம்பி, அவர் அக்கா வீட்டிற்கு சென்றோம். uniform'ஐ மாற்றி விட்டு, வீட்டில் இருந்து எடுத்து வந்த கலர் டிரஸ் போட்டு கொண்டோம்." data-en="After half-day school ended, we went with friend Sathya to his sister's house. Changed out of uniform into the colourful clothes we had brought from home.">
+          அரை நாள் பள்ளி முடிந்தவுடன், நண்பன் சத்யாவுடன் கிளம்பி, அவர் அக்கா வீட்டிற்கு சென்றோம். uniform'ஐ மாற்றி விட்டு, வீட்டில் இருந்து எடுத்து வந்த கலர் டிரஸ் போட்டு கொண்டோம்.
+        </p>
+        <p class="chapter__para reveal" data-ta="Theatre'ல நல்ல கூட்டம். நல்லவேளை, இதுவும் நமக்கு வசதி தான் — யாரும் பார்க்க மாட்டார்கள் என்று சந்தோசமாய் படம் பார்த்து வந்தோம். இடைவேளை வந்தது. 'சிறிது நேரம் கழித்து வெளியே போகலாம், அப்ப தான் எல்லோரும் உள்ளே வந்துவிடுவார்கள். நம்மை யாரும் பார்க்க மாட்டார்கள்' — சத்யா கூறினார்." data-en="The theatre was packed. Luckily, that worked in our favour — nobody would notice us. We happily watched the film. Interval came. 'Let's go out a little later, by then everyone will have come back inside. Nobody will spot us.' — Sathya said.">
+          Theatre'ல நல்ல கூட்டம். நல்லவேளை, இதுவும் நமக்கு வசதி தான் — யாரும் பார்க்க மாட்டார்கள் என்று சந்தோசமாய் படம் பார்த்து வந்தோம். இடைவேளை வந்தது. "சிறிது நேரம் கழித்து வெளியே போகலாம், அப்ப தான் எல்லோரும் உள்ளே வந்துவிடுவார்கள். நம்மை யாரும் பார்க்க மாட்டார்கள்" — சத்யா கூறினார்.
+        </p>
+
+        <blockquote class="chapter__quote chapter__quote--fun reveal">
+          <p data-ta="நாங்கள் restroom செல்லும் வழியில், என் வகுப்பு தோழன் பாபுவை பார்த்தோம். 'டேய் ஹரி.. நீ எங்கடா இங்க' என்று வியப்புடன் கேட்டான். நான் சற்று கலவரத்துடன், பயத்தை காட்டாமல் சிரித்து கொண்டே நகர்ந்தேன்." data-en="On the way to the restroom, we saw my classmate Babu. 'Hey Hari.. what are you doing here?' he asked in surprise. I moved away with a smile, not showing any fear.">
+            நாங்கள் restroom செல்லும் வழியில், என் வகுப்பு தோழன் பாபுவை பார்த்தோம். "டேய் ஹரி.. நீ எங்கடா இங்க" என்று வியப்புடன் கேட்டான். நான் சற்று கலவரத்துடன், பயத்தை காட்டாமல் சிரித்து கொண்டே நகர்ந்தேன்.
+          </p>
+        </blockquote>
+
+        <p class="chapter__para reveal" data-ta="இந்த நேரத்தில், நான் இன்னும் வீட்டிற்க்கு வரவில்லை என்று, என்னை தேடி அப்பா ஸ்கூலுக்கு வந்து விட்டார். Watchwoman, 'எல்லாரும் அப்பவே போய்டாங்க' என்று சொல்லி அப்பாவை அனுப்பிட்டாங்க. அப்பாவுக்கு பயம் வந்து விட்டது." data-en="At this point, since I hadn't come home yet, Appa came to school looking for me. The watchwoman said 'Everyone left long ago' and sent him away. Appa became frightened.">
+          இந்த நேரத்தில், நான் இன்னும் வீட்டிற்க்கு வரவில்லை என்று, என்னை தேடி அப்பா ஸ்கூலுக்கு வந்து விட்டார். Watchwoman, "எல்லாரும் அப்பவே போய்டாங்க" என்று சொல்லி அப்பாவை அனுப்பிட்டாங்க. அப்பாவுக்கு பயம் வந்து விட்டது.
+        </p>
+        <p class="chapter__para reveal" data-ta="Teacher, 'அவன் சர்க்கஸ் பார்க்கனும்னு சொன்னானா, ஏன்னா இங்க பக்கத்துல தான் சர்க்கஸ் நடக்குது.' அவங்க husband இன்னும் ஒரு படி மேல போய், அப்பாவிடம், 'நீங்க போலீஸ் compliant குடுத்துருங்க. இப்ப குழந்தைகளை கடத்துறாங்க' அப்படினு சொல்லிருக்காரு. அப்பா இன்னும் பயந்துட்டாரு." data-en="Teacher said, 'Did he say he wanted to see the circus? There's one right nearby.' Her husband went a step further, telling Appa, 'You should file a police complaint. Children are being kidnapped these days.' Appa became even more scared.">
+          Teacher, "அவன் சர்க்கஸ் பார்க்கனும்னு சொன்னானா, ஏன்னா இங்க பக்கத்துல தான் சர்க்கஸ் நடக்குது." அவங்க husband இன்னும் ஒரு படி மேல போய், அப்பாவிடம், "நீங்க போலீஸ் compliant குடுத்துருங்க. இப்ப குழந்தைகளை கடத்துறாங்க" அப்படினு சொல்லிருக்காரு. அப்பா இன்னும் பயந்துட்டாரு.
+        </p>
+        <p class="chapter__para reveal" data-ta="அப்பாவும் அண்ணனும் சேர்ந்து தேடிகிட்டே இருந்து, அப்படியே மகாராணி theatre பக்கம் வந்துட்டாங்க. அப்ப தான் படமும் முடிந்தது. நான் வெளிய வந்தா, அப்பாவும் அண்ணனும் முன்னாடி நடந்து போயிட்டு இருந்தாங்க. நான் 'அப்பா'னு கூப்பிட்டவுடன், என் அண்ணன் திரும்பி ஒரு முறை முறைச்சான் பாருங்க. எனக்கு அப்பவே எல்லாம் புரிஞ்சு போச்சு." data-en="Appa and my brother searched together and ended up near Maharani Theatre. The film had just ended. As I came out, they were walking ahead. When I called 'Appa!', my brother turned and gave me one look. I understood everything right then.">
+          அப்பாவும் அண்ணனும் சேர்ந்து தேடிகிட்டே இருந்து, அப்படியே மகாராணி theatre பக்கம் வந்துட்டாங்க. அப்ப தான் படமும் முடிந்தது. நான் வெளிய வந்தா, அப்பாவும் அண்ணனும் முன்னாடி நடந்து போயிட்டு இருந்தாங்க. நான் "அப்பா"னு கூப்பிட்டவுடன், என் அண்ணன் திரும்பி ஒரு முறை முறைச்சான் பாருங்க. எனக்கு அப்பவே எல்லாம் புரிஞ்சு போச்சு.
+        </p>
+        <p class="chapter__para reveal" data-ta="திங்கள் கிழமை ஸ்கூல் போகவே ஒரே பயம். Prayer முடிஞ்சு, வகுப்புக்கு போன பிறகு, attender அக்கா என் class'க்கு வந்து, 'ஹரி'ய H.M. madam கூப்பிட்டாங்க' என்று சொன்னாங்க. பயந்து கிட்டே போனேன். 'Saturday school முடிஞ்சு எங்கடா போன?' H.M. கேட்டாங்க." data-en="Going to school on Monday was terrifying. After assembly, the attender came to class and said 'H.M. madam is calling Hari.' I went with trembling legs. 'Where did you go after Saturday school?' H.M. asked.">
+          திங்கள் கிழமை ஸ்கூல் போகவே ஒரே பயம். Prayer முடிஞ்சு, வகுப்புக்கு போன பிறகு, attender அக்கா என் class'க்கு வந்து, "ஹரி'ய H.M. madam கூப்பிட்டாங்க" என்று சொன்னாங்க. பயந்து கிட்டே போனேன். "Saturday school முடிஞ்சு எங்கடா போன?" H.M. கேட்டாங்க.
+        </p>
+
+        <blockquote class="chapter__quote chapter__quote--fun reveal">
+          <p data-ta="ஏற்கனவே யோசிச்சி வச்ச மாதிரி, 'சர்க்கஸ் போனேன்' அப்படினு பொய் சொன்னேன். H.M. என்னை நல்லா திட்டி, 'போய் class'ல முட்டி போடு' என்று தண்டனை கொடுத்தார்கள். ஆனால் நான், class'க்கு வந்தது bench'ல அமர்ந்து கொண்டேன் 😄" data-en="As already planned, I lied: 'I went to the circus.' H.M. scolded me and said 'Go and kneel in class.' But I came to class and sat on the bench 😄">
+            ஏற்கனவே யோசிச்சி வச்ச மாதிரி, "சர்க்கஸ் போனேன்" அப்படினு பொய் சொன்னேன். H.M. என்னை நல்லா திட்டி, "போய் class'ல முட்டி போடு" என்று தண்டனை கொடுத்தார்கள். ஆனால் நான், class'க்கு வந்தது bench'ல அமர்ந்து கொண்டேன் 😄
+          </p>
+        </blockquote>
+
+        <p class="chapter__para reveal" data-ta="என் class டீச்சர், H.M.ஐ பார்த்து, 'ஏன், என்ன ஆச்சு' என்று கேட்க, 'இவன் Saturday மதியம், ஸ்கூல் முடிஞ்சதும் circus போயிருக்கான். வீட்டில் சொல்லவே இல்லை. இவன காணோம்னு, இவன் அப்பாவும், அண்ணனும் தேடு தேடுனு தேடி இருக்காங்க' என்று சொன்னாங்க." data-en="My class teacher asked H.M. 'Why, what happened?' She said, 'This fellow went to the circus after Saturday school. Didn't even tell his family. His father and brother searched everywhere thinking he was lost.'">
+          என் class டீச்சர், H.M.ஐ பார்த்து, "ஏன், என்ன ஆச்சு" என்று கேட்க, "இவன் Saturday மதியம், ஸ்கூல் முடிஞ்சதும் circus போயிருக்கான். வீட்டில் சொல்லவே இல்லை. இவன காணோம்னு, இவன் அப்பாவும், அண்ணனும் தேடு தேடுனு தேடி இருக்காங்க" என்று சொன்னாங்க.
+        </p>
+        <p class="chapter__para reveal" data-ta="எங்க டீச்சருக்கு அந்த அதிர்ச்சி அடங்குறதுக்குல்ல, நண்பன் பாபு, volunteer'யா எந்திருச்சு, 'mam.. நான் இவனை theatre'ல பார்த்தேன்' அப்படினு சொல்ல… Teacher'ம் H.M. என்னை பார்த்த பார்வை இருக்கே... நான் செத்தேன். 'போய் class'க்கு வெளிய Kneel down பண்ணுடா' என்று H.M. ஒரு திட்டு திட்டினாங்க." data-en="Before my teacher could recover from the shock, friend Babu voluntarily stood up and said 'Ma'am… I saw him at the theatre!' The look Teacher and H.M. gave me… I was dead. 'Go kneel outside the class!' H.M. scolded me fiercely.">
+          எங்க டீச்சருக்கு அந்த அதிர்ச்சி அடங்குறதுக்குல்ல, நண்பன் பாபு, volunteer'யா எந்திருச்சு, "mam.. நான் இவனை theatre'ல பார்த்தேன்" அப்படினு சொல்ல… Teacher'ம் H.M. என்னை பார்த்த பார்வை இருக்கே... நான் செத்தேன். "போய் class'க்கு வெளிய Kneel down பண்ணுடா" என்று H.M. ஒரு திட்டு திட்டினாங்க.
+        </p>
+
+        <div class="gratitude-box reveal">
+          <p data-ta="ஆனால், எல்லாம் முடிந்த பின், இரண்டு நண்பர்கள் என்னிடம் வந்து, 'நாங்க பாபு அப்படி சொன்னதுக்கு sorry கேக்குறோம்' என்று சொன்னார்கள். அன்று எனக்கு, பாபு மேல் பயங்கர கோபம் தான். ஆனால், இப்போ நினைத்து பார்த்தால், எந்த நேரத்திலும் உண்மை பேசணும்னு சொல்லி குடுத்த, teacher முன்னால், எழுந்து சொன்ன பாபு செய்தது நல்ல செயல் தான், என்று தோன்றுகிறது." data-en="But after everything was over, two friends came to me and said 'We're sorry that Babu said that.' That day I was furious at Babu. But now, looking back, what Babu did — standing up and speaking the truth in front of a teacher who always taught us to speak the truth — was actually the right thing to do.">
+            ஆனால், எல்லாம் முடிந்த பின், இரண்டு நண்பர்கள் என்னிடம் வந்து, "நாங்க பாபு அப்படி சொன்னதுக்கு sorry கேக்குறோம்" என்று சொன்னார்கள். அன்று எனக்கு, பாபு மேல் பயங்கர கோபம் தான். ஆனால், இப்போ நினைத்து பார்த்தால், எந்த நேரத்திலும் உண்மை பேசணும்னு சொல்லி குடுத்த, teacher முன்னால், எழுந்து சொன்ன பாபு செய்தது நல்ல செயல் தான், என்று தோன்றுகிறது.
+          </p>
+        </div>
+      </div>
+
+      <div class="chapter__backnav">
+        <a href="#index" class="back-btn scroll-link" data-ta="← அட்டவணைக்கு திரும்பு" data-en="← Back to Index">← அட்டவணைக்கு திரும்பு</a>
+        <a href="#chapter4" class="next-btn scroll-link" data-ta="அடுத்த தடம் →" data-en="Next Track →">அடுத்த தடம் →</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== CHAPTER 4 ===== -->
+  <article class="chapter chapter--even" id="chapter4">
+    <div class="chapter__track-badge">
+      <span class="track-label" data-ta="தடம் எண்" data-en="Track No.">தடம் எண்</span>
+      <span class="track-number">4</span>
+    </div>
+    <div class="container">
+      <header class="chapter__header reveal">
+        <div class="chapter__icon">🍲</div>
+        <h2 class="chapter__title" data-ta="ரசம்" data-en="Rasam (The Broth)">ரசம்</h2>
+      </header>
+
+      <div class="chapter__body">
+        <p class="chapter__para reveal" data-ta="இந்த சம்பவம் எங்கள் அம்மாவின் பயணத்தால் நடந்தது. நான் பள்ளியில் படிக்கும் போது நடந்த திருமண வைபவங்களுக்கு என்னை அம்மா அழைத்து சென்று இருக்கிறார்கள். ஆனால், அந்த ஒரு ஞாயிறு அன்று, அம்மா என்னையும் என் அண்ணனையும் வீட்டில் விட்டுவிட்டு மதுரையில் நடந்த சொந்தகாரங்க கல்யாணத்துக்கு கிளம்புனாங்க." data-en="This incident happened because of Amma's journey. During my school days, Amma used to take me to wedding functions. But that one Sunday, she left me and my brother at home and set off for a relative's wedding in Madurai.">
+          இந்த சம்பவம் எங்கள் அம்மாவின் பயணத்தால் நடந்தது. நான் பள்ளியில் படிக்கும் போது நடந்த திருமண வைபவங்களுக்கு என்னை அம்மா அழைத்து சென்று இருக்கிறார்கள். ஆனால், அந்த ஒரு ஞாயிறு அன்று, அம்மா என்னையும் என் அண்ணனையும் வீட்டில் விட்டுவிட்டு மதுரையில் நடந்த சொந்தகாரங்க கல்யாணத்துக்கு கிளம்புனாங்க.
+        </p>
+        <p class="chapter__para reveal" data-ta="என் அண்ணனை பத்தி சொல்லனும்னா இன்னொரு blog தான் எழுதணும். sampleக்கு ஒரே ஒரு விஷயம் மட்டும் சொல்றேன். உங்களுக்கு பள்ளி வகுப்புல பாடம் எடுத்தா நீங்க என்ன பண்ணுவீங்க? வீட்ல சாயங்காலம் அத படிப்பீங்க. ஆனா என் அண்ணன் மறு நாள் வகுப்புல ஆசிரியர் நடத்த போற பாடத்தை முதல் நாளே படிச்சுருவார்." data-en="To talk about my brother, I'd need to write another entire blog. Let me just give one example. When a lesson is taught in class, what do you do? You study it at home in the evening. But my brother would study the next day's lesson the previous day itself.">
+          என் அண்ணனை பத்தி சொல்லனும்னா இன்னொரு blog தான் எழுதணும். sampleக்கு ஒரே ஒரு விஷயம் மட்டும் சொல்றேன். உங்களுக்கு பள்ளி வகுப்புல பாடம் எடுத்தா நீங்க என்ன பண்ணுவீங்க? வீட்ல சாயங்காலம் அத படிப்பீங்க. ஆனா என் அண்ணன் மறு நாள் வகுப்புல ஆசிரியர் நடத்த போற பாடத்தை முதல் நாளே படிச்சுருவார்.
+        </p>
+
+        <div class="fact-card reveal">
+          <span class="fact-card__icon">🕯️</span>
+          <p data-ta="எங்கள் வீட்டில் கேஸ் அடுப்பு வருவதற்கே ரொம்பக் காலம் ஆகிவிட்டது. அதனால், பல வருடங்களாக அம்மா மண்ணெண்ணெய் அடுப்பில்தான் சமைத்து வந்தார். அந்த அகலமான திரி அடுப்பு சேவாக் மாதிரி! ஆரம்பத்தில் பட்டாசு வெடிப்பது போல படபடவென்று எரியும். அந்த மெல்லிய திரி அடுப்போ டிராவிட் மாதிரி! மெதுவாக எரிய ஆரம்பித்து, நீண்ட நேரம் நிலைத்து நிற்கும்!" data-en="It took a very long time for a gas stove to arrive at our home. So for many years, Amma cooked on a kerosene stove. The wide-wick stove was like Sehwag! It would burst and blaze at the start. The thin-wick stove was like Dravid! It would start slowly but burn steadily for a long time!">
+            எங்கள் வீட்டில் கேஸ் அடுப்பு வருவதற்கே ரொம்பக் காலம் ஆகிவிட்டது. அதனால், பல வருடங்களாக அம்மா மண்ணெண்ணெய் அடுப்பில்தான் சமைத்து வந்தார். அந்த அகலமான திரி அடுப்பு சேவாக் மாதிரி! ஆரம்பத்தில் பட்டாசு வெடிப்பது போல படபடவென்று எரியும். அந்த மெல்லிய திரி அடுப்போ டிராவிட் மாதிரி! மெதுவாக எரிய ஆரம்பித்து, நீண்ட நேரம் நிலைத்து நிற்கும்!
+          </p>
+        </div>
+
+        <p class="chapter__para reveal" data-ta="திருமணத்திற்குக் கிளம்பும் அவசரத்தில், எனக்கும் என் அண்ணனுக்கும் மதிய உணவுக்காக அம்மா தயார் செய்த உணவில் உப்பு போட மறந்துவிட்டார். மெனுவில் ரசமும் உருளைக்கிழங்கு வறுவலும்! ஒரு லட்சம் ரூபாய் கொடுத்தாலும், இந்தக் கூட்டணிக்கு ஈடு இணை கிடையாது." data-en="In the rush to leave for the wedding, Amma forgot to add salt to the food she prepared for us. The menu: Rasam and potato fry! Even if you paid a lakh of rupees, you can't match this combination.">
+          திருமணத்திற்குக் கிளம்பும் அவசரத்தில், எனக்கும் என் அண்ணனுக்கும் மதிய உணவுக்காக அம்மா தயார் செய்த உணவில் உப்பு போட மறந்துவிட்டார். மெனுவில் ரசமும் உருளைக்கிழங்கு வறுவலும்! ஒரு லட்சம் ரூபாய் கொடுத்தாலும், இந்தக் கூட்டணிக்கு ஈடு இணை கிடையாது.
+        </p>
+        <p class="chapter__para reveal" data-ta="நானும் அண்ணனும் பயங்கரப் பசியில் இருந்தோம். முதல் வாய் சாப்பிட்டதுமே உருளைக்கிழங்கு வறுவலில் உப்பே இல்லை என்பது புரிந்துவிட்டது. சில நிமிடங்கள் யோசித்த பிறகு, என் அண்ணன் ஒரு அருமையான யோசனையைச் சொன்னார்." data-en="My brother and I were ravenously hungry. At the very first bite we realised there was no salt in the potato fry. After a few minutes of thinking, my brother came up with a brilliant idea.">
+          நானும் அண்ணனும் பயங்கரப் பசியில் இருந்தோம். முதல் வாய் சாப்பிட்டதுமே உருளைக்கிழங்கு வறுவலில் உப்பே இல்லை என்பது புரிந்துவிட்டது. சில நிமிடங்கள் யோசித்த பிறகு, என் அண்ணன் ஒரு அருமையான யோசனையைச் சொன்னார்.
+        </p>
+
+        <blockquote class="chapter__quote reveal">
+          <p data-ta="ரசத்தில் கொஞ்சம் கூடுதலாக உப்பைப் போட்டோம். பிறகு, சாதத்தில் ரசத்தையும் உருளைக்கிழங்கு வறுவலையும் சேர்த்து நன்றாகப் பிசைந்து சாப்பிட்டோம். பசியின் வேகத்தில், உப்பு இல்லாத உருளைக்கிழங்கு வறுவலுக்குப் புதுமையான தீர்வு கண்டுபிடித்த மகிழ்ச்சியில், எல்லாவற்றையும் காலி செய்துவிட்டோம்!" data-en="We added extra salt to the rasam. Then we mixed the rasam and potato fry into the rice and ate it thoroughly. Driven by hunger and the joy of discovering a creative solution, we cleared everything off the plate!">
+            ரசத்தில் கொஞ்சம் கூடுதலாக உப்பைப் போட்டோம். பிறகு, சாதத்தில் ரசத்தையும் உருளைக்கிழங்கு வறுவலையும் சேர்த்து நன்றாகப் பிசைந்து சாப்பிட்டோம். பசியின் வேகத்தில், உப்பு இல்லாத உருளைக்கிழங்கு வறுவலுக்குப் புதுமையான தீர்வு கண்டுபிடித்த மகிழ்ச்சியில், எல்லாவற்றையும் காலி செய்துவிட்டோம்!
+          </p>
+        </blockquote>
+
+        <p class="chapter__para reveal" data-ta="உருளைக்கிழங்கு வறுவல் முழுவதும் காலியாகிவிட்டது. மிஞ்சியது ரசம் மட்டும்தான்! இரவு சாப்பாட்டுக்கு அம்மா எங்களுக்குத் தோசை கொடுத்தார். அம்மாவோ சாதத்துடன் ரசம் சாப்பிட்டார். அப்போது அம்மாவின் முகம் கோபத்தில் அப்படியே மாறிவிட்டது." data-en="The potato fry was completely finished. Only the rasam was left! For dinner, Amma gave us dosas. Amma ate rice with the rasam. That's when her face changed with anger.">
+          உருளைக்கிழங்கு வறுவல் முழுவதும் காலியாகிவிட்டது. மிஞ்சியது ரசம் மட்டும்தான்! இரவு சாப்பாட்டுக்கு அம்மா எங்களுக்குத் தோசை கொடுத்தார். அம்மாவோ சாதத்துடன் ரசம் சாப்பிட்டார். அப்போது அம்மாவின் முகம் கோபத்தில் அப்படியே மாறிவிட்டது.
+        </p>
+
+        <blockquote class="chapter__quote chapter__quote--fun reveal">
+          <p data-ta="&quot;ரசத்தில் யாருடா இவ்வளவு உப்பு போட்டது?&quot; 😄" data-en="&quot;Who put SO much salt in the rasam?!&quot; 😄">
+            "ரசத்தில் யாருடா இவ்வளவு உப்பு போட்டது?" 😄
+          </p>
+        </blockquote>
+      </div>
+
+      <div class="chapter__backnav">
+        <a href="#index" class="back-btn scroll-link" data-ta="← அட்டவணைக்கு திரும்பு" data-en="← Back to Index">← அட்டவணைக்கு திரும்பு</a>
+        <a href="#top" class="next-btn scroll-link" data-ta="🔝 மேலே செல்ல" data-en="🔝 Back to Top">🔝 மேலே செல்ல</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="site-footer__text" data-ta="பயணம் தொடரும்… இன்னும் சிறப்பான தரமான சம்பவங்களுடன் 🙂" data-en="The journey continues… with even more wonderful moments 🙂">
+        பயணம் தொடரும்… இன்னும் சிறப்பான தரமான சம்பவங்களுடன் 🙂
+      </p>
+      <a href="#top" class="scroll-link footer-top-btn" data-ta="↑ மேலே செல்ல" data-en="↑ Back to Top">↑ மேலே செல்ல</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
