@@ -1,0 +1,5 @@
+# Static HTML/CSS/JS site — no framework, package manager, or build step.
+# The site's files live in the HTLML/ folder and are published as-is.
+[build]
+  publish = "HTLML"
+  command = ""
